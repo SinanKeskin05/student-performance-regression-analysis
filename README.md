@@ -99,6 +99,26 @@ The academic dataset contains 110 initial observations and five variables, inter
 | Shapiro-Wilk | 0.0907 | Normality not rejected |
 | Breusch-Pagan | 0.2632 | No significant evidence of heteroscedasticity |
 | Durbin-Watson | 0.8018 | No significant evidence of first-order autocorrelation |
+## 📊 Data Visualizations
+
+### 1. Predictor Correlation Heatmap
+
+![Correlation Heatmap](predictor-correlations.png)
+
+The strongest correlation among numerical predictors was observed between individual study time and additional lesson hours (r = 0.7830).
+
+### 2. Regression Diagnostics
+
+![Residual Diagnostics](residual-diagnostics.png)
+
+Residual plots and the Normal Q-Q plot were examined to evaluate model assumptions and identify potential deviations from normality.
+
+### 3. Ridge Regression Trace
+
+![Ridge Regression](ridge-trace.png)
+
+The optimal regularization parameter was selected as λ = 0.1 using Generalized Cross-Validation (GCV).
+
 
 ## 💡 Key Findings
 
