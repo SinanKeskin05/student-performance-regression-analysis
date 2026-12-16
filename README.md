@@ -26,6 +26,7 @@ The academic dataset contains 110 initial observations and five variables, inter
 | X2 | Daily Individual Study Time (Hours) | Continuous |
 | X3 | Weekly Additional Lesson Hours | Continuous |
 | X4 | Study Method | Categorical |
+> **Data Availability:** The dataset was provided for academic purposes and is not publicly distributed. The R script and statistical findings are available for methodological reference.
 
 ## 🛠️ Tools & Technologies
 
